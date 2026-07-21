@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "A highly visual and interactive weather dashboard with instant geocoding and intelligent planning insights based on Open-Meteo API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
